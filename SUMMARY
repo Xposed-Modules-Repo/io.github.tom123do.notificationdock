@@ -1,0 +1,5 @@
+常驻通知栏收纳为图标 — HyperOS 4 · LSPosed · Redmi K40 (alioth)
+
+将常驻通知收纳为通知栏顶部大时钟右侧的圆形小图标，随系统渐显渐隐；点击展开/收起对应通知，长按打开应用通知设置（USB / LSPosed 特殊图标不支持长按）。
+
+仅作者 Redmi K40 第三方 HyperOS 4 真机实测，个人娱乐用途、随缘更新；安装前请先启用救砖模块并阅读 README 的限制与风险说明。源码与安装包：https://github.com/tom123Do/K40-Notification-Dock
